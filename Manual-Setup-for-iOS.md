@@ -2,9 +2,9 @@
 - build your project
 - enter a **Camera Usage Description** in Xcode
 
-![CameraUsageDescription](https://github.com/yasirkula/UnityNativeCamera/blob/master/screenshots/1.png)
+![CameraUsageDescription](https://github.com/yasirkula/UnityNativeCamera/blob/master/.github/screenshots/1.png)
 
 - also enter a **Microphone Usage Description** (see: https://github.com/yasirkula/UnityNativeCamera/issues/2)
 - insert `-framework MobileCoreServices -framework ImageIO` to the **Other Linker Flags** of *Unity-iPhone Target*:
 
-![OtherLinkerFlags](https://github.com/yasirkula/UnityNativeCamera/blob/master/screenshots/2.png)
+![OtherLinkerFlags](https://github.com/yasirkula/UnityNativeCamera/blob/master/.github/screenshots/2.png)
