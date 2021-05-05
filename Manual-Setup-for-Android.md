@@ -18,8 +18,6 @@ Here, you should change **MY_UNIQUE_AUTHORITY** with a **unique string**. That i
 
 ![AndroidManifest](https://github.com/yasirkula/UnityNativeCamera/blob/master/.github/screenshots/AndroidManifest.png)
 
-To verify this step, you can check the contents of *Temp/StagingArea/AndroidManifest.xml* to see if the *<provider ... />* is still there **after** building your project to Android.
-
 - (optional) inside the `<manifest>...</manifest>` tag of your AndroidManifest, insert `<uses-feature android:name="android.hardware.camera" android:required="false" />` to declare that your app benefits from camera (if your app requires a camera/can't run without one, then change the value of *android:required* to *true*)
 
 **NOTE:** if you are also using the [NativeShare](https://github.com/yasirkula/UnityNativeShare/) plugin, make sure that each plugin's provider has a different **android:authorities** string.
