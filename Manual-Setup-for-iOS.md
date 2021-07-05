@@ -1,4 +1,4 @@
-- set the value of **ENABLED** to *false* in *NCPostProcessBuild.cs*
+- set the value of **Automated Setup** to *false* at *Project Settings/yasirkula/Native Camera*
 - build your project
 - enter a **Camera Usage Description** in Xcode
 
